@@ -1,0 +1,27 @@
+.page {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2rem;
+  padding: 1rem;
+}
+.plant-list {
+  flex: 2;
+}
+
+.cart {
+  flex: 1;
+  border-left: 2px solid #ddd;
+  padding-left: 1rem;
+}
+.plant-item {
+  border: 1px solid #ccc;
+  padding: 0.5rem 1rem;
+  margin-bottom: 0.5rem;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between; /* pushes name and button apart */
+  align-items: center;
+  background-color: #fafafa;
+  margin: 1%;
+}
