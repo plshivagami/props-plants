@@ -38,7 +38,7 @@ export default function App() {
 
   return (
     <>
-      <h1>Plant List</h1>
+      <h1>Proper Plants</h1>
       <div className="page">
         <PlantList plants={PLANTS} addToCart={addToCart} />
         <Cart cart={cart} decreaseQty={decreaseQty} increaseQty={increaseQty} />

@@ -8,8 +8,10 @@ export default function Cart({ cart, increaseQty, decreaseQty }) {
         <ul className="toCart">
           {cart.map((item) => (
             <li key={item.id}>
-              {item.image} {item.name} — Qty: {item.quantity}
+              {item.image} {item.name}
+              <br />
               <button onClick={() => decreaseQty(item.id)}>-</button>
+              <span className="qty">{item.quantity}</span>
               <button onClick={() => increaseQty(item.id)}>+</button>
             </li>
           ))}
